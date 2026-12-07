@@ -31,8 +31,8 @@
 
 ### Estadísticas de GitHub
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=jon4s-code&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jon4s-code&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=jon4s-code&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jon4s-code&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
 </div>
 
 <div align="center">
