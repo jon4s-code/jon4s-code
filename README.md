@@ -38,3 +38,10 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=jon4s-code&theme=tokyonight&hide_border=true" />
 </div>
+
+---
+
+### Actividad
+<div align="center">
+  <img src="https://raw.githubusercontent.com/jon4s-code/jon4s-code/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+</div>
