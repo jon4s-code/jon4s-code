@@ -8,6 +8,15 @@
   </a>
 </div>
 
+<div align="center">
+  <a href="https://www.linkedin.com/in/TU-USUARIO">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tu-correo@ejemplo.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</div>
+
 ---
 
 ### About Me
@@ -17,8 +26,8 @@ Dual-degree Engineer (**INSA Centre Val de Loire, France** & **Universidad Nacio
 - **Featured & Active Projects:**
   - **Multi-Agent Cyber Crisis Simulation:** Autonomous Red Team / Blue Team / Evaluator orchestration using `CrewAI`, `Ollama`, `Pydantic`, and `Streamlit` with local vector memory.
   - **`IGym` (Private):** Mobile workout tracking and muscle anatomy application built with `React Native`, `TypeScript`, `Expo`, and `Supabase`.
-  - **`iVideo`:** Desktop utility in `Python` and `CustomTkinter` for clip editing, GIF creation, and AI upscaling (`Real-ESRGAN`).
-  - **Security & Data Privacy:** Secure web architectures with Role-Based Access Control (`RBAC`), ML-driven vulnerability detection pipelines, and data anonymization analysis (`INSAnonym`).
+  - **[`iVideo`](https://github.com/jotorress/iVideo):** Desktop utility in `Python` and `CustomTkinter` for clip editing, GIF creation, and AI upscaling (`Real-ESRGAN`).
+  - **Security & Data Privacy:** Secure web architectures with Role-Based Access Control (`RBAC`), ML-driven vulnerability detection pipelines ([`iSecure`](https://github.com/jotorress/iSecure)), and data anonymization analysis ([`INSAnonym`](https://github.com/jotorress/INSAnonym-master)).
   - **Indie Game Dev:** 2D RPG built in `Godot` (`GDScript`) featuring custom pixel art.
 
 ---
@@ -26,7 +35,7 @@ Dual-degree Engineer (**INSA Centre Val de Loire, France** & **Universidad Nacio
 ### Tech Stack
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,react,supabase,bash,linux,docker,kubernetes,postgres,godot&perline=5" />
+    <img src="https://skillicons.dev/icons?i=python,ts,react,supabase,bash,linux,docker,kubernetes,postgres,godot&perline=5" alt="Tech Stack" />
   </a>
 </div>
 
@@ -34,17 +43,21 @@ Dual-degree Engineer (**INSA Centre Val de Loire, France** & **Universidad Nacio
 
 ### GitHub Stats
 <div align="center">
-  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api?username=jotorress&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jotorress&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=jotorress&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jotorress&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jotorress&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=jotorress&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
 ### Activity
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jotorress/jotorress/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jotorress/jotorress/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jotorress/jotorress/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/jotorress/jotorress/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
